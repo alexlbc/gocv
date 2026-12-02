@@ -1,4 +1,4 @@
-// go:build !gocv_specific_modules || (gocv_specific_modules && gocv_mcc)
+//go:build !gocv_specific_modules || (gocv_specific_modules && gocv_mcc)
 
 #include "mcc.h"
 
