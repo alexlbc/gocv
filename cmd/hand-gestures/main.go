@@ -16,7 +16,7 @@ import (
 	"math"
 	"os"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 const MinimumArea = 3000

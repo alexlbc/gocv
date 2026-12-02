@@ -11,7 +11,7 @@ import (
 	"image"
 	"unsafe"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // WBDetector is a wrapper around the cv::xobjdetect::WBDetector.

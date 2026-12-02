@@ -7,7 +7,7 @@ package contrib
 import (
 	"testing"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func TestBm3dDenoisingStepWithParams(t *testing.T) {

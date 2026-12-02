@@ -7,7 +7,7 @@ package contrib
 import "C"
 
 import (
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // ImgHashBase defines the interface used for all of the img_hash algorithms.

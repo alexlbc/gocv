@@ -8,7 +8,7 @@ package contrib
 */
 import "C"
 import (
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // AnisotropicDiffusion performs anisotropic diffusion on an image.

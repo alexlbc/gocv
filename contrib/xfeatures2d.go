@@ -12,7 +12,7 @@ import (
 	"reflect"
 	"unsafe"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // SURF is a wrapper around the cv::SURF algorithm.

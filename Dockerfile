@@ -4,9 +4,9 @@ FROM ghcr.io/hybridgroup/opencv:5.1.0
 
 ENV GOPATH /go
 
-COPY . /go/src/gocv.io/x/gocv/
+COPY . /go/src/github.com/alexlbc/gocv/v5/
 
-WORKDIR /go/src/gocv.io/x/gocv
+WORKDIR /go/src/github.com/alexlbc/gocv/v5
 RUN go build -tags example -o /build/gocv_version ./cmd/version/
 
 CMD ["/build/gocv_version"]

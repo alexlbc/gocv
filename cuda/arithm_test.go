@@ -5,7 +5,7 @@ package cuda
 import (
 	"testing"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func TestAbs(t *testing.T) {

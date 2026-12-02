@@ -1,7 +1,7 @@
 package main
 
 import (
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func main() {

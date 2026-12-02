@@ -4,9 +4,9 @@ FROM ghcr.io/hybridgroup/opencv:5.1.0-gpu-cuda-11 AS gocv-gpu
 
 ENV GOPATH /go
 
-COPY . /go/src/gocv.io/x/gocv/
+COPY . /go/src/github.com/alexlbc/gocv/v5/
 
-WORKDIR /go/src/gocv.io/x/gocv
+WORKDIR /go/src/github.com/alexlbc/gocv/v5
 RUN go build -tags cuda -o /build/gocv_cuda_version ./cmd/cuda/
 
 CMD ["/build/gocv_cuda_version"]

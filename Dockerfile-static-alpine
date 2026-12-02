@@ -24,9 +24,9 @@ ENV GOPATH /go
 
 # Copy the GoCV source code
 
-COPY . /go/src/gocv.io/x/gocv/
+COPY . /go/src/github.com/alexlbc/gocv/v5/
 
-WORKDIR /go/src/gocv.io/x/gocv
+WORKDIR /go/src/github.com/alexlbc/gocv/v5
 
 ENV CGO_CXXFLAGS="--std=c++17"
 ENV CGO_CPPFLAGS="-I/usr/local/include/opencv5"

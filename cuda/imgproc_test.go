@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/pascaldekloe/goe/verify"
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func TestCanny_Detect(t *testing.T) {

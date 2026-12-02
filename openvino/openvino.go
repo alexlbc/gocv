@@ -2,4 +2,4 @@
 //
 // For further details, please see:
 // https://software.intel.com/en-us/openvino-toolkit
-package openvino // import "gocv.io/x/gocv/openvino"
+package openvino // import "github.com/alexlbc/gocv/v5/openvino"

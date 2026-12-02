@@ -9,7 +9,7 @@ import "C"
 import (
 	"image"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // TrackerKCF is a Tracker based on KCF, which is a novel tracking framework that

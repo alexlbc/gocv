@@ -5,7 +5,7 @@ package contrib
 import (
 	"testing"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func TestWBDetector(t *testing.T) {

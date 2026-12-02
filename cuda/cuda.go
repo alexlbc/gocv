@@ -3,7 +3,7 @@
 // For further details, please see:
 // https://github.com/opencv/opencv
 //
-// import "gocv.io/x/gocv/cuda"
+// import "github.com/alexlbc/gocv/v5/cuda"
 package cuda
 
 /*
@@ -11,7 +11,7 @@ package cuda
 #include "cuda.h"
 */
 import "C"
-import "gocv.io/x/gocv"
+import "github.com/alexlbc/gocv/v5"
 
 type FeatureSet int
 

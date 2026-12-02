@@ -22,8 +22,8 @@ import (
 	"os"
 	"time"
 
+	"github.com/alexlbc/gocv/v5"
 	"github.com/hybridgroup/mjpeg"
-	"gocv.io/x/gocv"
 )
 
 var (

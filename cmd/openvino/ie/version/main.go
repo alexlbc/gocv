@@ -12,8 +12,8 @@ package main
 import (
 	"fmt"
 
-	"gocv.io/x/gocv"
-	"gocv.io/x/gocv/openvino/ie"
+	"github.com/alexlbc/gocv/v5"
+	"github.com/alexlbc/gocv/v5/openvino/ie"
 )
 
 func main() {

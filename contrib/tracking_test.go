@@ -6,7 +6,7 @@ import (
 	"image"
 	"testing"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func BaseTestTracker(t *testing.T, tracker gocv.Tracker, name string) {

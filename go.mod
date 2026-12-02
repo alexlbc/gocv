@@ -1,4 +1,4 @@
-module gocv.io/x/gocv
+module github.com/alexlbc/gocv/v5
 
 go 1.21
 

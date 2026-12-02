@@ -5,7 +5,7 @@
 // For further details, please see:
 // https://github.com/opencv/c
 //
-// import "gocv.io/x/gocv/cuda"
+// import "github.com/alexlbc/gocv/v5/cuda"
 package cuda
 
 /*

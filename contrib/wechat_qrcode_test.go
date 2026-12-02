@@ -7,7 +7,7 @@ import (
 	"reflect"
 	"testing"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 func TestNewWeChatQRCode(t *testing.T) {

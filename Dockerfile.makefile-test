@@ -14,7 +14,7 @@ RUN apt-get update && apt-get install -y \
     libtbb-dev libharfbuzz-dev libfreetype6-dev \
     && rm -rf /var/lib/apt/lists/*
 
-WORKDIR /go/src/gocv.io/x/gocv
+WORKDIR /go/src/github.com/alexlbc/gocv/v5
 
 COPY . .
 

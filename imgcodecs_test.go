@@ -6,8 +6,6 @@ import (
 	"io/ioutil"
 	"log"
 	"net/http"
-	"os"
-	"path"
 	"path/filepath"
 	"strconv"
 	"testing"
@@ -72,7 +70,7 @@ func TestIMEncode(t *testing.T) {
 }
 
 func ExampleIMEncodeWithParams() {
-	img := IMRead(path.Join(os.Getenv("GOPATH"), "src/gocv.io/x/gocv/images/face-detect.jpg"), IMReadColor)
+	img := IMRead("images/face-detect.jpg", IMReadColor)
 	if img.Empty() {
 		log.Fatal("Invalid Mat")
 	}

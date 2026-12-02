@@ -10,7 +10,7 @@ import "C"
 import (
 	"image"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // PredictResponse represents a predicted label and associated confidence.

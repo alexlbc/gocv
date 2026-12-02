@@ -12,7 +12,7 @@ import (
 	"image/color"
 	"unsafe"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 type FreeType2 struct {

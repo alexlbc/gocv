@@ -14,7 +14,7 @@ import (
 	"image"
 	"unsafe"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 // Abs computes an absolute value of each matrix element.

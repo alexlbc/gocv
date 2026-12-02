@@ -13,8 +13,8 @@ package main
 import (
 	"fmt"
 
-	"gocv.io/x/gocv"
-	"gocv.io/x/gocv/cuda"
+	"github.com/alexlbc/gocv/v5"
+	"github.com/alexlbc/gocv/v5/cuda"
 )
 
 func main() {

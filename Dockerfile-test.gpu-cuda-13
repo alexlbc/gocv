@@ -9,9 +9,9 @@ FROM ghcr.io/hybridgroup/opencv:5.1.0-gpu-cuda-13 AS gocv-gpu-test-cuda-13
 ENV GOPATH /go
 ENV PATH="${PATH}:/go/bin"
 
-COPY . /go/src/gocv.io/x/gocv/
+COPY . /go/src/github.com/alexlbc/gocv/v5/
 
-WORKDIR /go/src/gocv.io/x/gocv
+WORKDIR /go/src/github.com/alexlbc/gocv/v5
 
 RUN go install github.com/rakyll/gotest@latest
 

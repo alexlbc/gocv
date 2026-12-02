@@ -22,8 +22,8 @@ import (
 	"image/color"
 	"os"
 
-	"gocv.io/x/gocv"
-	"gocv.io/x/gocv/contrib"
+	"github.com/alexlbc/gocv/v5"
+	"github.com/alexlbc/gocv/v5/contrib"
 )
 
 func main() {

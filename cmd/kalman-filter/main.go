@@ -32,7 +32,7 @@ import (
 	"image/color"
 	"math"
 
-	"gocv.io/x/gocv"
+	"github.com/alexlbc/gocv/v5"
 )
 
 var (

@@ -14,8 +14,8 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/alexlbc/gocv/v5"
 	"github.com/subeshb1/wasm-go-image-to-ascii/convert"
-	"gocv.io/x/gocv"
 )
 
 const (

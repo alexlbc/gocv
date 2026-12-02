@@ -5,9 +5,9 @@ FROM --platform=$BUILDPLATFORM ghcr.io/hybridgroup/opencv:5.1.0-static AS gocv-b
 
 ENV GOPATH /go
 
-COPY . /go/src/gocv.io/x/gocv/
+COPY . /go/src/github.com/alexlbc/gocv/v5/
 
-WORKDIR /go/src/gocv.io/x/gocv
+WORKDIR /go/src/github.com/alexlbc/gocv/v5
 
 RUN --mount=target=. \
     --mount=type=cache,target=/root/.cache/go-build \
